@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hattrick League Scout"
+  short_description: "Track every league rival and tactical change"
+  default_prompt: "Use $hattrick-league-scout to inspect all current league rivals using manager.yaml, refresh dated opponent profiles and report meaningful changes without changing the game."

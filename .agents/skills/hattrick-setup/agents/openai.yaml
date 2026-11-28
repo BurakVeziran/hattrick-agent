@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hattrick Setup"
+  short_description: "Set up your club profile and management choices"
+  default_prompt: "Use $hattrick-setup to inspect my club without changing the game, guide me through goals and permissions, and create or resume my private manager profile."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hattrick Match Review"
+  short_description: "Review completed matches and decision outcomes"
+  default_prompt: "Use $hattrick-match-review to review completed matches against their saved plans, reconcile actual events and training evidence, and record lessons without changing the game."

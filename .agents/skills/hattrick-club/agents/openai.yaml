@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hattrick Club"
+  short_description: "Manage club operations or report weekly status"
+  default_prompt: "Use $hattrick-club to review club finances using manager.yaml and carry out justified permitted coach, staff and stadium decisions within shared plans and cash reserves."

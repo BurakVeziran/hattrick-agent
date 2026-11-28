@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hattrick Youth"
+  short_description: "Manage academy prospects, training and matches"
+  default_prompt: "Use $hattrick-youth to manage the youth academy using manager.yaml, review prospects and reports, and complete permitted scouting, development and match tasks within the youth budget."

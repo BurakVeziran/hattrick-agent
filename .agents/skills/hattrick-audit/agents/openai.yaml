@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hattrick Audit"
+  short_description: "Check records, commitments and management gaps"
+  default_prompt: "Use $hattrick-audit to audit the private profile, shared records and relevant live evidence for inconsistencies and forgotten obligations, and report findings without changing the game or financial ledgers."

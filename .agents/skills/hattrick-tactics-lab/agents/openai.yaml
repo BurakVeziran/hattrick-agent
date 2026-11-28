@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hattrick Tactics Lab"
+  short_description: "Compare tactical scenarios without saving orders"
+  default_prompt: "Use $hattrick-tactics-lab to compare useful tactical alternatives for the current squad and opponent using observed evidence and safe simulator previews, without saving match or default orders."

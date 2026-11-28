@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hattrick Messages"
+  short_description: "Review inbox threads and send authorised replies"
+  default_prompt: "Use $hattrick-messages to check New and Read conversations, reconcile Sent history, and send routine replies permitted by manager.yaml using verified club facts and existing plans."

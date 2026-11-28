@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hattrick Daily"
+  short_description: "Prepare matches and protect training minutes"
+  default_prompt: "Use $hattrick-daily to prepare this week’s senior matches using manager.yaml, refresh their opponents, preserve training and complete permitted daily tasks."

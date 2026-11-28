@@ -1,0 +1,71 @@
+# Private profile template. All game-changing permissions start disabled.
+# Copy outside the installed skill as manager.yaml; never publish real profiles.
+schema_version: 1
+language: en
+timezone: UTC
+team:
+  id: null
+  currency: null
+browser:
+  preferred: null
+auth:
+  auto_login: false
+  env_file: .env
+  username_key: USERNAME
+  password_key: PASSWORD
+records_dir: club
+strategy_file: club/strategy.md
+scouting:
+  scope: next_opponent
+permissions:
+  set_lineups: false
+  set_tactics: false
+  arrange_friendlies: false
+  change_training: false
+  buy_players: false
+  sell_players: false
+  dismiss_players: false
+  manage_staff: false
+  change_coach: false
+  expand_stadium: false
+  manage_youth: false
+  reply_messages: false
+budgeting:
+  mode: fixed
+protections:
+  protected_player_ids: []
+  sell_protected_ids: []
+  dismiss_protected_ids: []
+limits:
+  minimum_cash: null
+  purchases:
+    plan_id: null
+    total_budget: null
+    per_player_max: null
+    max_added_weekly_wages: null
+  sales:
+    max_listing_fee: null
+  dismissals:
+    max_per_run: 1
+    max_total_fees_per_run: 0
+  staff:
+    plan_id: null
+    total_upfront_budget: null
+    max_added_weekly_cost: null
+  coach:
+    plan_id: null
+    total_upfront_budget: null
+    max_added_weekly_cost: null
+  stadium:
+    plan_id: null
+    total_project_budget: null
+    max_added_weekly_cost: null
+  youth:
+    plan_id: null
+    total_upfront_budget: null
+    max_weekly_spend: null
+notifications:
+  on_action: true
+  on_problem: true
+  on_meaningful_change: true
+  on_no_change: false

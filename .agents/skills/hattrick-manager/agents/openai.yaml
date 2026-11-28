@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hattrick Manager"
+  short_description: "Choose and run due club routines in one call"
+  default_prompt: "Use $hattrick-manager to check the current local time, live club calendar, shared records, in-game notifications and new/read inbox conversations, then complete due workflows and authorised routine replies within manager.yaml permissions."

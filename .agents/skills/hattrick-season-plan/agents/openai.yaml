@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hattrick Season Plan"
+  short_description: "Plan seasons, squad turnover and financial goals"
+  default_prompt: "Use $hattrick-season-plan to review the club’s multi-season roadmap and compare realistic training, squad-turnover and financial scenarios without changing strategy, authority or the game."

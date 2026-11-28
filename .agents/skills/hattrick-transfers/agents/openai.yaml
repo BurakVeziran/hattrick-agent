@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hattrick Transfers"
+  short_description: "Manage transfers or report development returns"
+  default_prompt: "Use $hattrick-transfers to manage the club’s justified transfer needs using manager.yaml, shared budgets and training goals, and follow submitted bids through verified outcomes."

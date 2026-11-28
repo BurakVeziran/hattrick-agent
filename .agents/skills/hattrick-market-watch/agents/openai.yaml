@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hattrick Market Watch"
+  short_description: "Track comparable prices and transfer candidates"
+  default_prompt: "Use $hattrick-market-watch to review the club’s watched player profiles and completed comparable sales, update private market evidence and candidates, and make no bids or listings."

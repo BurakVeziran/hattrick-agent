@@ -1,0 +1,40 @@
+---
+name: hattrick-training
+description: Review Hattrick senior development, actual training minutes, trainee progress and cohort turnover, then maintain the training plan and permitted training settings. Use for training audits and development planning.
+---
+
+# Hattrick Training
+
+## Start and authority
+
+Read [shared run rules](../hattrick-shared/references/run-contract.md), [configuration](../hattrick-shared/references/configuration.md) and the resolved strategy, state, recent journal and relevant private records. Resolve `manager.yaml` from the user's selected workspace, never from the installation directory. All skills use the same profile, credentials and ledgers. If absent, use the shared setup procedure without overwriting existing files; start with observation only.
+
+A bare invocation selects only this skill's declared scope; its read-only modes stay read-only even with mutation flags enabled. Explicit inspection stays read-only even if flags are true. Decide and complete justified enabled actions without asking for routine approval; missing/false flags do not grant authority. Do not change permissions, protections or user caps. Read other areas for needed evidence, but do not automatically launch other workflows. Reconcile pending actions and shared commitments first; avoid concurrent live mutations. Authenticate only when account access is needed; a general explanation needs no login.
+
+## Shared game knowledge
+
+Read [development studies](../hattrick-shared/references/game/development-studies.md) for best eligible minutes, stamina allocation and model limits. Use [development data](../hattrick-shared/references/game/player-development-data.md) for the complete age/share matrix, minute curves and relevant training coefficients. Distinguish steady-maintenance estimates from next-week changes and use the actual trainee cohort before proposing a setting. Load only relevant sections and retain their historical, disputed or estimated status.
+
+## Login and session recovery — do this yourself
+
+Read [browser operations and the login recipe](../hattrick-shared/references/browser-operations.md#authentication) before accessing the account. Use the configured browser and reuse its signed-in Hattrick tab. If logged out and `auth.auto_login: true`, resolve `auth.env_file` against the directory containing the active `manager.yaml`, read the configured `username_key` and `password_key` as local data inside the CUA JavaScript runtime, and enter their variable values into the genuine HTTPS `hattrick.org` login form using documented UI methods. The shared recipe explains `node:fs/promises` and native `App.paste()` without exposing credentials. Do not ask the user to log in merely because the session expired, credentials are in a local file, or no dedicated secret-injection API exists. Never print secrets, put literal secrets into tool-call source, shell-source the file, or use HTTP login/scraping. Submit once, verify the configured team ID, reopen the interrupted page and check whether the previous action already succeeded. Escalate only a concrete access failure, missing/invalid credentials, CAPTCHA/MFA or another real blocker. A false auto-login setting stays false.
+
+## Senior development workflow
+
+Read [squad and training management](../hattrick-shared/references/squad-management.md), [training knowledge](../hattrick-shared/references/game/core-training.md) and, when applicable, [playmaking allocation](../hattrick-shared/references/midfield-management.md). Read [match operations](../hattrick-shared/references/match-operations.md) or [friendlies](../hattrick-shared/references/friendly-operations.md) before executing allocation repairs. Verify consequential unclear mechanics against current official rules.
+
+1. Read strategy, `development.md`, roster, current training type/intensity/stamina share, last/next update and relevant match reports. Do not impose playmaking, a fixed cohort size, formation or sale milestone on another club. Account for the club's actual eligible training calendar and positions.
+2. Reconcile actual credited minutes by player/position/window from completed matches, including substitutions and injuries. Keep expected future minutes and training estimates separate from observed reports/skill changes. Do not assume two appearances mean full training or double-credit minutes beyond the rules.
+3. Review each trainee's age, skills, specialty, stamina/form, wages, progress evidence and strategic role. Assess remaining development, marginal training return, potential graduation/sale timing and replacement pipeline. A rounded skill value or estimate alone does not prove no further development remains. Avoid precise unsupported sublevel or sale-price claims.
+4. Maintain the development plan: priority cohorts, eligible training positions, competition balance, maximum/minimum allocations where justified, the next review point and unresolved needs. Preserve explicit user priorities; do not silently overwrite their strategy or protections. When a strategic choice is genuinely missing, retain the current direction and request only that decision while completing independent analysis.
+5. With `change_training`, apply a justified strategy-aligned type/intensity/stamina adjustment, considering development, injuries and competitive goals. Verify all persisted settings. Read coach/staff data when needed for the estimate, but record staffing recommendations for the club workflow rather than changing them.
+6. With `set_lineups`, repair training allocations in the necessary senior fixtures while preserving competitive viability and saved tactics. Refresh relevant opponent evidence before material personnel changes. With `arrange_friendlies`, fill an actual eligible-match gap after checking cup and pending bookings. During eligible off-season weeks 15/16, a weekend friendly can cover a separate next training window; verify it is actually booked, assign trainees only to the eligible training positions for that window, and keep its minutes provisional until the match is played. Do not count the weekend match in a current preview that ends before its kickoff. If tactic/attitude also needs changing, it requires `set_tactics` and the same match-evidence checks. Otherwise leave those fields unchanged.
+7. Record the revised allocation and actual/provisional minutes in `development.md` and affected `matches/<id>.md`. After the relevant training update, inspect the official training report and record only observed skill changes; a planned lineup or expected 90 minutes is not evidence that a skill increased. Put candidate recruitments or trainee sales into `transfers.md` as needs/proposals; this workflow does not submit bids, list or dismiss players.
+
+### Boundary with daily management
+
+This skill owns the strategic development review and training settings. Daily management reads this plan and executes the week’s match preparation. Training repairs may touch specific match orders, but do not automatically trigger full league scouting or general daily management. Academy development belongs to the youth skill and never contributes senior minutes.
+
+## Verify and finish
+
+Before each save, re-read current permissions and volatile live facts. Record intent, save once, reopen the same entity and compare persisted values; reconcile an uncertain result before retrying. Follow [records and notifications](../hattrick-shared/references/records-and-notifications.md): update the same private records, retain dated evidence, distinguish observed/completed from estimated/planned, and report verified changes, material gaps and next checks in the configured language/timezone. Record needs outside this skill's scope for the appropriate workflow. Apply [time-bound follow-up automation](../hattrick-shared/references/follow-up-automation.md) to actual training updates and related deadlines. Do not message other managers or buy real-money features as part of this invocation. Structural validation is not proof of live login, saving or unattended execution.

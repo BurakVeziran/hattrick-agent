@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hattrick Research"
+  short_description: "Research rules, forum advice and HT Press"
+  default_prompt: "Use $hattrick-research to research the most relevant open Hattrick questions using official sources, forums and HT Press, and keep sourced private findings without changing the game."

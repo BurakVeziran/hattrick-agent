@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hattrick Training"
+  short_description: "Review trainee progress and weekly development"
+  default_prompt: "Use $hattrick-training to review senior development using manager.yaml, reconcile actual training minutes and player progress, and implement permitted training-plan adjustments."
